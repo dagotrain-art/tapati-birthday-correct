@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Hind+Siliguri:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0f0c29;
+            background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+            color: #fff;
+            font-family: 'Hind Siliguri', sans-serif;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero { padding: 50px 20px; }
+        h1 { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: #ff758c; margin-bottom: 20px; }
+        
+        .letter-container {
+            max-width: 700px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 30px;
+            margin: 20px;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            padding: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 3px solid #fff;
+            transition: transform 0.5s;
+        }
+
+        .gallery img:hover { transform: scale(1.05); }
+
+        .btn-play {
+            background: #ff758c;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 50px;
+        }
+        .btn-play:hover { background: #ff4d6a; transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>শুভ জন্মদিন! ❤️</h1>
+        <p>For the girl who makes my life a miracle.</p>
+    </div>
+
+    <div class="letter-container">
+        <p>Happy birthday my love, my heart, my peace, my home.</p>
+        <p>
+            অনেক বড়ো হও, অনেক ভালো থাকো। তোর আসা আমার লাইফে মিরাকলের থেকে কম না। তুই স্বপ্ন দেখ, আর তোর প্রত্যেক স্বপ্ন পূরণ করার দায়িত্ব আমার। আমাদের এই পথচলা যেন সারা জীবন এভাবেই চলতে থাকে। তুই পাশে থাকলে দুনিয়ার সব কঠিন পথও সহজ মনে হয়। আজকের এই দিনে শুধু এটাই বলতে চাই—আমি তোকে অসম্ভব ভালোবাসি। অনেক ভালো থাক, আর সব সময় আমার সাথে থাক। Love you so much my heart! ❤️
+        </p>
+    </div>
+
+    <div class="gallery" id="gallery">
+        <img src="1000425485.jpg" alt="Memory 1">
+        <img src="1000425486.jpg" alt="Memory 2">
+        <img src="1000425487.jpg" alt="Memory 3">
+        <img src="1000425488.jpg" alt="Memory 4">
+        <img src="1000425489.jpg" alt="Memory 5">
+        <img src="1000425490.jpg" alt="Memory 6">
+        <img src="1000425491.jpg" alt="Memory 7">
+    </div>
+
+    <button class="btn-play" onclick="playMusic()">Play Our Song 🎵</button>
+
+    <audio id="bg-music" loop>
+        <source src="ishq_wala_love.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function playMusic() {
+            const music = document.getElementById('bg-music');
+            music.play();
+        }
+    </script>
+
+</body>
+</html>
